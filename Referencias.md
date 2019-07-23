@@ -28,8 +28,8 @@
 
 ### ARDUINO Y CONCEPTOS BÁSICOS DE ELECTRÓNICA
 
-**Más información**
-
 - [Conceptos básicos sobre señales eléctricas](http://www.arduino.utfsm.cl/1-conceptos-de-electronica-basica/)
+
 - [Componentes electrónicos](https://aprendiendoarduino.wordpress.com/tag/ley-de-ohm/)
+
 - [Voltaje, Corriente, Resistencia, y Ley de Ohm](http://cursos.mcielectronics.cl/voltaje-corriente-resistencia-y-ley-de-ohm/)
