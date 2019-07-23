@@ -1,12 +1,10 @@
-Puedes contar con más información oficial de p5.js, consultando:
+### P5.JS
 
 - [Introducción a la Programación con p5.js](https://www.youtube.com/watch?v=DtAHvMjMzMQ)
 
 - [p5.js | get started](https://p5js.org/es/get-started/)
 
 - [The Coding Train - p5.js tutorials](https://www.youtube.com/user/shiffman/playlists?shelf_id=14&view=50&sort=dd)
-
-#### Referencias
 
 - [Introducción a Datos - Pablo H. Paladino](https://visualizacionuc.github.io/introduccion-datos/)
 
@@ -19,3 +17,19 @@ Puedes contar con más información oficial de p5.js, consultando:
 - Para aprovechar un JSON que ya está en línea, que incluye los nombres de los hijos de Apu y Manjula: https://api.myjson.com/bins/rexzi
 
 - Para comenzar a explorar p5.js con su editor en línea: https://editor.p5js.org/
+
+### PROCESSING
+
+- https://processing.org/examples/
+
+- https://www.openprocessing.org/
+
+- [Learning Processing: A Beginner's Guide to Programming Images, Animations, and Interaction](https://www.youtube.com/user/shiffman/playlists?view=50&sort=dd&shelf_id=2)
+
+### ARDUINO Y CONCEPTOS BÁSICOS DE ELECTRÓNICA
+
+**Más información**
+
+- [Conceptos básicos sobre señales eléctricas](http://www.arduino.utfsm.cl/1-conceptos-de-electronica-basica/)
+- [Componentes electrónicos](https://aprendiendoarduino.wordpress.com/tag/ley-de-ohm/)
+- [Voltaje, Corriente, Resistencia, y Ley de Ohm](http://cursos.mcielectronics.cl/voltaje-corriente-resistencia-y-ley-de-ohm/)
